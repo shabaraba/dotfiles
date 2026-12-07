@@ -13,7 +13,7 @@ replacements=(
     go:go node:node deno:deno
     gh:gh jq:jq ripgrep:rg fd:fd fzf:fzf bat:bat git-delta:delta jj:jj
     zoxide:zoxide lsd:lsd peco:peco stylua:stylua black:black
-    tree-sitter-cli:tree-sitter uv:uv awscli:aws terraform:terraform
+    tree-sitter-cli:tree-sitter uv:uv terraform:terraform
     cmake:cmake gradle:gradle cloudflared:cloudflared eslint_d:eslint_d yarn:yarn
 )
 commands=(graphify graphify-mcp)
