@@ -1,0 +1,6 @@
+{
+  "name": "session-github-refs",
+  "version": "0.1.0",
+  "description": "Lists the GitHub PRs and issues this session handled or referenced in a pane",
+  "types": "./types/index.d.ts"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "session-id-menu",
+  "version": "0.1.0",
+  "description": "Adds right-click menu rows that copy this session's IDs"
+}

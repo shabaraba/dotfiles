@@ -41,6 +41,7 @@ ln -snfv $PWD/claude/commands $HOME/.claude/commands
 ln -snfv $PWD/claude/agents $HOME/.claude/agents
 ln -snfv $PWD/claude/hooks $HOME/.claude/hooks
 ln -snfv $PWD/claude/rules $HOME/.claude/rules
+ln -snfv $PWD/claude/mods $HOME/.claude/mods
 mkdir -p $HOME/.claude/skills
 # Link private skills directly to ~/.claude/skills/ (not as subdirectory)
 if [ -d "$PWD/claude/skills/private" ]; then
