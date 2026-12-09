@@ -151,6 +151,7 @@ return {
       deny = deny,
       rules = rules,
       delegated_approval = true,
+      trust_background_jobs = true,
     },
     chat = {
       frontmatter = {
