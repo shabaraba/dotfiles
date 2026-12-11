@@ -111,7 +111,11 @@ return {
           chat_model = "deepseek/deepseek-v4.1-flash",
           helper_model = "deepseek/deepseek-v4.1-flash",
           env = { CMD_ZDR = "1" },
-          extensions = { provider = "command-code", mcp_exposure = "deferred" },
+          extensions = {
+            provider = "command-code",
+            mcp_exposure = "deferred",
+            skills = { "~/.claude/skills" },
+          },
         },
         -- ローカルモデルに戻す場合: provider = "bonsai-local"、modelはbonsai2-27b（llama-server :8080）。
       },
