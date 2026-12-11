@@ -106,12 +106,14 @@ return {
           chat_model = "deepseek/deepseek-v4.1-flash",
           helper_model = "deepseek/deepseek-v4.1-flash"
         },
-        -- 現在のvibing.nvimはPi未対応。対応版で有効化する際の設定を保存。
-        -- pi = {
-        --   path = vim.fn.expand("~/.local/share/pi-agent/node_modules/.bin/pi"),
-        --   extensions = { provider = "bonsai-local" },
-        -- },
-        -- bonsai-localはllama-server :8080、modelはbonsai2-27b。
+        pi          = {
+          path = vim.fn.expand("~/.local/share/pi-agent/node_modules/.bin/pi"),
+          chat_model = "deepseek/deepseek-v4.1-flash",
+          helper_model = "deepseek/deepseek-v4.1-flash",
+          env = { CMD_ZDR = "1" },
+          extensions = { provider = "command-code" },
+        },
+        -- ローカルモデルに戻す場合: provider = "bonsai-local"、modelはbonsai2-27b（llama-server :8080）。
       },
       chat = {
         agent = "claude",
@@ -156,7 +158,7 @@ return {
     chat = {
       frontmatter = {
         cycle = {
-          agent = { "claude", "codex", "commandcode" }, -- ]v はこれらを往復する
+          agent = { "claude", "codex", "commandcode", "pi" }, -- ]v はこれらを往復する
         },
       },
       context = {
