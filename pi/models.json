@@ -1,0 +1,28 @@
+{
+  "providers": {
+    "command-code": {
+      "modelOverrides": {
+        "deepseek/deepseek-v4.1-flash": { "input": ["text", "image"], "contextWindow": 200000 },
+        "deepseek/deepseek-v4.1-flash-fast": { "input": ["text", "image"], "contextWindow": 200000 },
+        "deepseek/deepseek-v4.1-flash-ultrafast": { "input": ["text", "image"], "contextWindow": 200000 }
+      }
+    },
+    "mlx-local": {
+      "baseUrl": "http://127.0.0.1:8081/v1",
+      "api": "openai-completions",
+      "apiKey": "not-needed",
+      "models": [
+        { "id": "mlx-community/KAT-Coder-V2.5-Dev-OptiQ-4bit-REAP-18B" },
+        { "id": "mlx-community/gpt-oss-20b-MXFP4-Q8" }
+      ]
+    },
+    "bonsai-local": {
+      "baseUrl": "http://127.0.0.1:8080/v1",
+      "api": "openai-completions",
+      "apiKey": "not-needed",
+      "models": [
+        { "id": "bonsai2-27b" }
+      ]
+    }
+  }
+}

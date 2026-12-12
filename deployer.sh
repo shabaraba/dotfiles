@@ -33,6 +33,8 @@ if [ -f "$PWD/git/config.local" ]; then
 fi
 
 echo "  - 🚚 for AI✨️"
+mkdir -p $HOME/.pi/agent
+ln -snfv $PWD/pi/models.json $HOME/.pi/agent/models.json
 mkdir -p $HOME/.claude
 ln -snfv $PWD/claude/CLAUDE.md $HOME/.claude/CLAUDE.md
 ln -snfv $PWD/claude/settings.json $HOME/.claude/settings.json
