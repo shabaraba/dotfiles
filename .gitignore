@@ -27,6 +27,7 @@ gemini/settings.json
 sh/zsh/private/env.zsh
 sh/zsh/private/alias.zsh
 git/config.local
+pi/agent-dir.local
 claude/settings.json
 claude/skills/private/
 .serena/
