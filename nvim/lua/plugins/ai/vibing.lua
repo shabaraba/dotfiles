@@ -100,6 +100,8 @@ return {
         },
         opencode    = {
           process = "duplex",
+          chat_model = "opencode-go/muse-ember-1.1",
+          helper_model = "opencode-go/muse-ember-1.1",
         },
         commandcode = {
           process = "duplex",
@@ -162,7 +164,7 @@ return {
     chat = {
       frontmatter = {
         cycle = {
-          agent = { "claude", "codex", "commandcode", "pi" }, -- ]v はこれらを往復する
+          agent = { "claude", "codex", "commandcode", "pi", "opencode" }, -- ]v はこれらを往復する
         },
       },
       context = {

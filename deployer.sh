@@ -79,6 +79,10 @@ if [ -d "$PWD/gemini" ]; then
   ln -snfv $PWD/gemini/commands $HOME/.gemini/commands
 fi
 
+echo "  - 🚚 for OpenCode"
+mkdir -p $HOME/.config/opencode
+ln -snfv $PWD/opencode/opencode.json $HOME/.config/opencode/opencode.json
+
 echo "  - 🚚 for Command Code"
 mkdir -p $HOME/.commandcode
 # Command Code rewrites these atomically (temp file + rename), which replaces a symlink.
