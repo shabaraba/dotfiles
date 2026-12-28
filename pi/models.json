@@ -1,6 +1,7 @@
 {
   "providers": {
     "command-code": {
+      "compat": { "sendSessionAffinityHeaders": true },
       "modelOverrides": {
         "deepseek/deepseek-v4.1-flash": { "input": ["text", "image"], "contextWindow": 200000 },
         "deepseek/deepseek-v4.1-flash-fast": { "input": ["text", "image"], "contextWindow": 200000 },
