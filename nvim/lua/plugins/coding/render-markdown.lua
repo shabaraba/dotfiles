@@ -9,7 +9,7 @@ return {
     vim.api.nvim_set_hl(0, 'RenderMarkdownCodeInline', { link = 'Keyword' })
     vim.api.nvim_set_hl(0, 'RenderMarkdownH2Bg', { bg = '#325967' })
     local table_stripe = require('utils.markdown_table_stripe')
-    table_stripe.define_highlight()
+    table_stripe.setup()
     opts.custom_handlers = { markdown = { extends = true, parse = table_stripe.parse } }
     require('render-markdown').setup(opts)
   end,
