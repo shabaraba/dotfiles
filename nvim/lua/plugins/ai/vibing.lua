@@ -124,6 +124,7 @@ return {
       chat = {
         agent = "claude",
         model = "sonnet",
+        handoff_state = { enabled = true },
       },
       helpers = {
         agent = "claude",
