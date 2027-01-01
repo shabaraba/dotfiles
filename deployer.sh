@@ -33,8 +33,24 @@ if [ -f "$PWD/git/config.local" ]; then
 fi
 
 echo "  - 🚚 for AI✨️"
-mkdir -p $HOME/.pi/agent
-ln -snfv $PWD/pi/models.json $HOME/.pi/agent/models.json
+pi_agent_dir="${PI_CODING_AGENT_DIR:-$HOME/.pi/agent}"
+if [ -f "$PWD/pi/agent-dir.local" ]; then
+  IFS= read -r pi_agent_dir_local < "$PWD/pi/agent-dir.local"
+  if [ -n "$pi_agent_dir_local" ]; then
+    case "$pi_agent_dir_local" in
+      '~') pi_agent_dir="$HOME" ;;
+      '~/'*) pi_agent_dir="$HOME/${pi_agent_dir_local#'~/'}" ;;
+      *) pi_agent_dir="$pi_agent_dir_local" ;;
+    esac
+  fi
+fi
+mkdir -p "$pi_agent_dir"
+ln -snfv "$PWD/pi/models.json" "$pi_agent_dir/models.json"
+pi_settings="$pi_agent_dir/settings.json"
+if [ -f "$pi_settings" ] && [ ! -L "$pi_settings" ]; then
+  mv "$pi_settings" "$pi_settings.bak"
+fi
+ln -snfv "$PWD/pi/settings.json" "$pi_settings"
 mkdir -p $HOME/.claude
 ln -snfv $PWD/claude/CLAUDE.md $HOME/.claude/CLAUDE.md
 ln -snfv $PWD/claude/settings.json $HOME/.claude/settings.json

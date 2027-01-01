@@ -1,0 +1,21 @@
+{
+  "lastChangelogVersion": "0.87.1",
+  "theme": "dark",
+  "packages": [
+    "npm:@commandcode/pi-commandcode-provider"
+  ],
+  "defaultProvider": "command-code",
+  "defaultModel": "deepseek/deepseek-v4.1-flash",
+  "compaction": {
+    "enabled": true
+  },
+  "defaultTools": [
+    "read",
+    "bash",
+    "edit",
+    "write",
+    "grep",
+    "find",
+    "ls"
+  ]
+}
